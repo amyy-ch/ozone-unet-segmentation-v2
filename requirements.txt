@@ -1,0 +1,10 @@
+# evaluation scripts
+torch>=2.0
+numpy>=1.24
+pillow>=9.5
+scipy>=1.10
+opencv-python-headless>=4.8   # leakage_check.py only
+# notebooks (Colab installs these itself)
+matplotlib>=3.7
+albumentations>=2.0           # training notebook
+segmentation-models-pytorch>=0.5   # pretrained-encoder model and score of its weights

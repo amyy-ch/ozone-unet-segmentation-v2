@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the paper and this repository."
+title: "Automated quantification of ozone-induced foliar injury with a U-Net: code, notebooks and results"
+type: software
+license: MIT
+authors:
+  - family-names: Chen
+    given-names: Amy
+  - family-names: Gaekwad
+    given-names: Sanskriti
+  - family-names: Wu
+    given-names: Yuhan
+  - family-names: Hatheway
+    given-names: Becca
+  - family-names: Lombardozzi
+    given-names: Danica
+  - family-names: Wright
+    given-names: Erika
+  - family-names: Huang
+    given-names: Guanyu
+preferred-citation:
+  type: article
+  title: "Automated Quantification of Ozone-Induced Foliar Injury in Bioindicator Plants from Field Photographs Using Deep Learning"
+  status: preprint
+  authors:
+    - family-names: Chen
+      given-names: Amy
+    - family-names: Gaekwad
+      given-names: Sanskriti
+    - family-names: Wu
+      given-names: Yuhan
+    - family-names: Hatheway
+      given-names: Becca
+    - family-names: Lombardozzi
+      given-names: Danica
+    - family-names: Wright
+      given-names: Erika
+    - family-names: Huang
+      given-names: Guanyu
