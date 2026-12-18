@@ -1,0 +1,6 @@
+injury_level,test_patches,mean_labeled_pct,mean_predicted_pct,empty_predictions_pct,pooled_dice,pooled_recall
+no injury (0%),691,0.0,0.0454,95.6585,0.0,
+trace (0 to 1%),133,0.435,0.293,57.8947,0.3584,0.2999
+light (1 to 6%),142,2.2049,1.8347,15.493,0.6065,0.5556
+moderate (6 to 25%),44,12.9223,12.1787,4.5455,0.7949,0.7721
+heavy (25% or more),29,39.5935,37.9796,0.0,0.8455,0.8283

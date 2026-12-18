@@ -1,0 +1,173 @@
+{
+ "n_patches": 750,
+ "labeled_injury_inside_leaf": 0.9170258313532682,
+ "r2": 0.9445051767775625,
+ "mae": 0.7584819181529117,
+ "strict": {
+  "exact": 0.816,
+  "within_one": 0.9946666666666667,
+  "kappa": 0.8509076740801997,
+  "confusion": [
+   [
+    393,
+    25,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    91,
+    165,
+    3,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    4,
+    32,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    3,
+    20,
+    2,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    1
+   ]
+  ]
+ },
+ "rounded": {
+  "exact": 0.8506666666666667,
+  "within_one": 0.9946666666666667,
+  "kappa": 0.8725590955806783,
+  "confusion": [
+   [
+    456,
+    24,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    66,
+    129,
+    5,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    5,
+    31,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    20,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    2,
+    1
+   ]
+  ]
+ },
+ "photos": {
+  "Coneflower.NoInjury.5": {
+   "labeled_pct": 0.0,
+   "predicted_pct": 0.0014629829758003473,
+   "labeled_class": "0%",
+   "predicted_class": "1 to 6%"
+  },
+  "Coneflower.OzoneInjury.10": {
+   "labeled_pct": 0.08842579053301844,
+   "predicted_pct": 0.020090487062217843,
+   "labeled_class": "1 to 6%",
+   "predicted_class": "1 to 6%"
+  },
+  "Coneflower.OzoneInjury.6": {
+   "labeled_pct": 1.1304065136975858,
+   "predicted_pct": 0.719094120948969,
+   "labeled_class": "1 to 6%",
+   "predicted_class": "1 to 6%"
+  },
+  "Milkweed.OzoneInjury.3": {
+   "labeled_pct": 7.263148169068034,
+   "predicted_pct": 6.199852020208444,
+   "labeled_class": "7 to 25%",
+   "predicted_class": "7 to 25%"
+  },
+  "Potato.OzoneInjury.3": {
+   "labeled_pct": 2.110084676698006,
+   "predicted_pct": 2.4331040420203145,
+   "labeled_class": "1 to 6%",
+   "predicted_class": "1 to 6%"
+  },
+  "SnapBean.NoInjury.5": {
+   "labeled_pct": 0.0,
+   "predicted_pct": 0.0,
+   "labeled_class": "0%",
+   "predicted_class": "0%"
+  },
+  "SnapBean.OzoneInjury.11": {
+   "labeled_pct": 2.775278459912046,
+   "predicted_pct": 4.195954253369522,
+   "labeled_class": "1 to 6%",
+   "predicted_class": "1 to 6%"
+  },
+  "SnapBean.OzoneInjury.23": {
+   "labeled_pct": 13.888026298882084,
+   "predicted_pct": 12.943900715295328,
+   "labeled_class": "7 to 25%",
+   "predicted_class": "7 to 25%"
+  },
+  "SnapBean.OzoneInjury.4": {
+   "labeled_pct": 0.32464993134772807,
+   "predicted_pct": 0.4468553204062361,
+   "labeled_class": "1 to 6%",
+   "predicted_class": "1 to 6%"
+  }
+ },
+ "photos_exact": 8
+}

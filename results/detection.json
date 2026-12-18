@@ -1,0 +1,63 @@
+{
+ "patch": {
+  "injured": 348,
+  "detected": 247,
+  "sensitivity": 0.7097701149425287,
+  "uninjured": 691,
+  "empty": 661,
+  "specificity": 0.9565846599131693
+ },
+ "false_positives": {
+  "mean_pct_all_uninjured": 0.045416427590222505,
+  "n_with_fp": 30,
+  "mean_pct_where_fp": 1.0460917154947917,
+  "max_pct": 3.8860321044921875
+ },
+ "detection_by_level": {
+  "0 to 0.25%": {
+   "n": 46,
+   "detected": 8
+  },
+  "0.25 to 1%": {
+   "n": 87,
+   "detected": 48
+  },
+  "1 to 2%": {
+   "n": 83,
+   "detected": 66
+  },
+  "2 to 6%": {
+   "n": 59,
+   "detected": 54
+  },
+  "6 to 100%": {
+   "n": 73,
+   "detected": 71
+  }
+ },
+ "smallest_reliable_pct": 1.25,
+ "smallest_reliable_pixels": 3277,
+ "dice_by_camera": {
+  "Coneflower at 3072 x 2304": 0.3090029041626331,
+  "Coneflower at 5184 x 3456": 0.0,
+  "Coneflower at 6000 x 4000": 0.47988349606309844,
+  "Milkweed at 6000 x 4000": 0.7987043423874337,
+  "Potato at 3072 x 2304": 0.7546820576464734,
+  "SnapBean at 4032 x 3024": 0.8753492992778084,
+  "SnapBean at 6000 x 4000": 0.6958737266671431,
+  "iPhone": 0.8753492992778084,
+  "network cameras": 0.7585824248818036
+ },
+ "photo": {
+  "injured": 7,
+  "detected": 7,
+  "uninjured": 2,
+  "empty": 1,
+  "false_positive_pct_of_image": {
+   "Coneflower.NoInjury.5": 0.0011944694501600365,
+   "SnapBean.NoInjury.5": 0.0
+  }
+ },
+ "ccc_patch": 0.973390726079214,
+ "ccc_photo_leaf_based": 0.986632076980654
+}

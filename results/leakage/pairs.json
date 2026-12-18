@@ -1,0 +1,1580 @@
+[
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 11,
+  "hist": 0.701
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 10,
+  "hist": 0.473
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.8",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 10,
+  "hist": 0.391
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 9,
+  "hist": 0.422
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 9,
+  "hist": 0.121
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 9,
+  "hist": 0.78
+ },
+ {
+  "a": "val:Coneflower.NoInjury.3",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 9,
+  "hist": 0.043
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 7,
+  "hist": 0.261
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 7,
+  "hist": 0.666
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 7,
+  "hist": 0.335
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 7,
+  "hist": 0.299
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 7,
+  "hist": 0.21
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 7,
+  "hist": 0.093
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 7,
+  "hist": 0.421
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 7,
+  "hist": 0.195
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 7,
+  "hist": 0.383
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 7,
+  "hist": 0.655
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 7,
+  "hist": 0.388
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 7,
+  "hist": 0.694
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 7,
+  "hist": 0.774
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 7,
+  "hist": 0.374
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 7,
+  "hist": 0.706
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 7,
+  "hist": 0.384
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 7,
+  "hist": 0.723
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 7,
+  "hist": 0.009
+ },
+ {
+  "a": "train:Milkweed.NoInjury.1",
+  "b": "val:Milkweed.NoInjury.2",
+  "inliers": 7,
+  "hist": 0.301
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.12",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 7,
+  "hist": 0.275
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 6,
+  "hist": 0.476
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 6,
+  "hist": 0.396
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 6,
+  "hist": 0.39
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 6,
+  "hist": 0.276
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 6,
+  "hist": 0.678
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 6,
+  "hist": 0.488
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 6,
+  "hist": 0.635
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 6,
+  "hist": 0.212
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 6,
+  "hist": 0.109
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 6,
+  "hist": 0.538
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 6,
+  "hist": 0.587
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 6,
+  "hist": 0.62
+ },
+ {
+  "a": "train:Potato.NoInjury.1",
+  "b": "val:Potato.OzoneInjury.1",
+  "inliers": 6,
+  "hist": 0.551
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 6,
+  "hist": 0.392
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 6,
+  "hist": 0.721
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 6,
+  "hist": 0.641
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 6,
+  "hist": 0.652
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 6,
+  "hist": 0.647
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 6,
+  "hist": 0.73
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 6,
+  "hist": 0.179
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 6,
+  "hist": 0.438
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 6,
+  "hist": 0.473
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 6,
+  "hist": 0.448
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 6,
+  "hist": 0.508
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 6,
+  "hist": 0.328
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 6,
+  "hist": 0.455
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 6,
+  "hist": 0.033
+ },
+ {
+  "a": "val:Coneflower.NoInjury.3",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 6,
+  "hist": 0.274
+ },
+ {
+  "a": "val:Coneflower.NoInjury.3",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 6,
+  "hist": 0.566
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.12",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 6,
+  "hist": 0.317
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.3",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 6,
+  "hist": 0.528
+ },
+ {
+  "a": "val:SnapBean.NoInjury.7",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 6,
+  "hist": 0.39
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 5,
+  "hist": 0.609
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.348
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.412
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 5,
+  "hist": 0.131
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.137
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 5,
+  "hist": 0.899
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 5,
+  "hist": 0.593
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.619
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.386
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.331
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.105
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 5,
+  "hist": 0.232
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.53
+ },
+ {
+  "a": "train:Milkweed.OzoneInjury.1",
+  "b": "val:Milkweed.NoInjury.2",
+  "inliers": 5,
+  "hist": 0.281
+ },
+ {
+  "a": "train:Milkweed.OzoneInjury.1",
+  "b": "test:Milkweed.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.23
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.389
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.272
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 5,
+  "hist": 0.353
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.256
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.318
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.266
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 5,
+  "hist": 0.277
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.472
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.205
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.563
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.153
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.298
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 5,
+  "hist": 0.265
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.245
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.097
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.116
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.603
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.708
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.531
+ },
+ {
+  "a": "train:Potato.OzoneInjury.2",
+  "b": "test:Potato.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.958
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.331
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 5,
+  "hist": 0.293
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 5,
+  "hist": 0.157
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 5,
+  "hist": 0.387
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.13",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 5,
+  "hist": 0.347
+ },
+ {
+  "a": "train:Potato.NoInjury.1",
+  "b": "test:Potato.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.605
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.515
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 5,
+  "hist": 0.475
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.673
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.477
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.503
+ },
+ {
+  "a": "train:SnapBean.NoInjury.1",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.683
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 5,
+  "hist": 0.087
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 5,
+  "hist": 0.166
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.15",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.538
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 5,
+  "hist": 0.796
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.24",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.535
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.687
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.522
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.209
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.68
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.413
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.545
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.223
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.302
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.513
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.805
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.513
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 5,
+  "hist": 0.758
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 5,
+  "hist": 0.112
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 5,
+  "hist": 0.392
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 5,
+  "hist": 0.118
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.613
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.483
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.469
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.451
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.321
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.242
+ },
+ {
+  "a": "train:SnapBean.NoInjury.4",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.19
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 5,
+  "hist": 0.226
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 5,
+  "hist": 0.434
+ },
+ {
+  "a": "train:Potato.OzoneInjury.4",
+  "b": "val:Potato.OzoneInjury.1",
+  "inliers": 5,
+  "hist": 0.697
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 5,
+  "hist": 0.271
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.076
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 5,
+  "hist": 0.362
+ },
+ {
+  "a": "train:Milkweed.NoInjury.1",
+  "b": "val:Milkweed.OzoneInjury.2",
+  "inliers": 5,
+  "hist": 0.499
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.757
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.362
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.513
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.252
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 5,
+  "hist": 0.268
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.084
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.222
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.102
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.235
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.18",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.609
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.18",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.65
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.18",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.564
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.18",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 5,
+  "hist": 0.783
+ },
+ {
+  "a": "val:SnapBean.NoInjury.7",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 5,
+  "hist": 0.323
+ },
+ {
+  "a": "val:SnapBean.NoInjury.7",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 5,
+  "hist": 0.35
+ },
+ {
+  "a": "val:SnapBean.NoInjury.7",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 5,
+  "hist": 0.197
+ },
+ {
+  "a": "val:Potato.OzoneInjury.1",
+  "b": "test:Potato.OzoneInjury.3",
+  "inliers": 5,
+  "hist": 0.614
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.471
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 4,
+  "hist": 0.425
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 4,
+  "hist": 0.565
+ },
+ {
+  "a": "train:Coneflower.NoInjury.2",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 4,
+  "hist": 0.647
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.521
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.22",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 4,
+  "hist": 0.554
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 4,
+  "hist": 0.207
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 4,
+  "hist": 0.102
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 4,
+  "hist": 0.364
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 4,
+  "hist": 0.659
+ },
+ {
+  "a": "train:Milkweed.OzoneInjury.1",
+  "b": "val:Milkweed.OzoneInjury.2",
+  "inliers": 4,
+  "hist": 0.553
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.627
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.2",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 4,
+  "hist": 0.622
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 4,
+  "hist": 0.81
+ },
+ {
+  "a": "train:SnapBean.NoInjury.3",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 4,
+  "hist": 0.313
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 4,
+  "hist": 0.232
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 4,
+  "hist": 0.673
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.12",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 4,
+  "hist": 0.441
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 4,
+  "hist": 0.765
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 4,
+  "hist": 0.677
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 4,
+  "hist": 0.61
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 4,
+  "hist": 0.576
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.25",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 4,
+  "hist": 0.558
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.417
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 4,
+  "hist": 0.59
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 4,
+  "hist": 0.378
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.7",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 4,
+  "hist": 0.623
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 4,
+  "hist": 0.19
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 4,
+  "hist": 0.437
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 4,
+  "hist": 0.264
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 4,
+  "hist": 0.51
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.19",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 4,
+  "hist": 0.189
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.556
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 4,
+  "hist": 0.306
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 4,
+  "hist": 0.631
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 4,
+  "hist": 0.033
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 4,
+  "hist": 0.208
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 4,
+  "hist": 0.14
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 4,
+  "hist": 0.473
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 4,
+  "hist": 0.466
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 4,
+  "hist": 0.181
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.2",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 4,
+  "hist": 0.51
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 4,
+  "hist": 0.359
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 4,
+  "hist": 0.738
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 4,
+  "hist": 0.447
+ },
+ {
+  "a": "train:SnapBean.NoInjury.6",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 4,
+  "hist": 0.293
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 4,
+  "hist": 0.119
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 4,
+  "hist": 0.623
+ },
+ {
+  "a": "train:Potato.OzoneInjury.4",
+  "b": "test:Potato.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.745
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 4,
+  "hist": 0.007
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.595
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 4,
+  "hist": 0.401
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 4,
+  "hist": 0.269
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.13",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 4,
+  "hist": 0.336
+ },
+ {
+  "a": "val:Milkweed.NoInjury.2",
+  "b": "test:Milkweed.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.697
+ },
+ {
+  "a": "val:Milkweed.OzoneInjury.2",
+  "b": "test:Milkweed.OzoneInjury.3",
+  "inliers": 4,
+  "hist": 0.434
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.12",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 4,
+  "hist": 0.644
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.3",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 4,
+  "hist": 0.569
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.3",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 4,
+  "hist": 0.503
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 3,
+  "hist": 0.144
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 3,
+  "hist": 0.904
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 3,
+  "hist": 0.418
+ },
+ {
+  "a": "train:Coneflower.NoInjury.4",
+  "b": "val:Coneflower.OzoneInjury.1",
+  "inliers": 3,
+  "hist": 0.184
+ },
+ {
+  "a": "val:SnapBean.OzoneInjury.3",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 2,
+  "hist": 0.577
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 1,
+  "hist": 0.203
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.4",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 1,
+  "hist": 0.496
+ },
+ {
+  "a": "train:Coneflower.NoInjury.1",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 1,
+  "hist": 0.598
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 1,
+  "hist": 0.126
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 1,
+  "hist": 0.263
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 1,
+  "hist": 0.215
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 1,
+  "hist": 0.379
+ },
+ {
+  "a": "train:Potato.OzoneInjury.2",
+  "b": "val:Potato.OzoneInjury.1",
+  "inliers": 1,
+  "hist": 0.642
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 1,
+  "hist": 0.413
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.16",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 1,
+  "hist": 0.413
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.14",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 1,
+  "hist": 0.513
+ },
+ {
+  "a": "train:SnapBean.NoInjury.2",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 1,
+  "hist": 0.646
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.17",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 1,
+  "hist": 0.208
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 1,
+  "hist": 0.368
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 1,
+  "hist": 0.146
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 1,
+  "hist": 0.702
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 1,
+  "hist": 0.287
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "val:Coneflower.OzoneInjury.12",
+  "inliers": 1,
+  "hist": 0.114
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.3",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 1,
+  "hist": 0.386
+ },
+ {
+  "a": "train:Milkweed.NoInjury.1",
+  "b": "test:Milkweed.OzoneInjury.3",
+  "inliers": 1,
+  "hist": 0.213
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.16",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 1,
+  "hist": 0.517
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.8",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 1,
+  "hist": 0.412
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.8",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 1,
+  "hist": 0.693
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.1",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 1,
+  "hist": 0.417
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.1",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 1,
+  "hist": 0.132
+ },
+ {
+  "a": "val:Coneflower.OzoneInjury.1",
+  "b": "test:Coneflower.OzoneInjury.10",
+  "inliers": 1,
+  "hist": 0.682
+ },
+ {
+  "a": "train:SnapBean.OzoneInjury.10",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 0,
+  "hist": 0.688
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 0,
+  "hist": 0.249
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 0,
+  "hist": 0.407
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "test:Coneflower.NoInjury.5",
+  "inliers": 0,
+  "hist": 0.445
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.9",
+  "b": "test:Coneflower.OzoneInjury.6",
+  "inliers": 0,
+  "hist": 0.134
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "val:SnapBean.OzoneInjury.3",
+  "inliers": 0,
+  "hist": 0.149
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "val:SnapBean.OzoneInjury.18",
+  "inliers": 0,
+  "hist": 0.211
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "val:SnapBean.NoInjury.7",
+  "inliers": 0,
+  "hist": 0.157
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "test:SnapBean.OzoneInjury.4",
+  "inliers": 0,
+  "hist": 0.268
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "test:SnapBean.OzoneInjury.11",
+  "inliers": 0,
+  "hist": 0.254
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "test:SnapBean.NoInjury.5",
+  "inliers": 0,
+  "hist": 0.114
+ },
+ {
+  "a": "train:SnapBean.NoInjury.8",
+  "b": "test:SnapBean.OzoneInjury.23",
+  "inliers": 0,
+  "hist": 0.253
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.14",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 0,
+  "hist": 0.774
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.11",
+  "b": "val:Coneflower.NoInjury.3",
+  "inliers": 0,
+  "hist": 0.581
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.5",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 0,
+  "hist": 0.22
+ },
+ {
+  "a": "train:Coneflower.OzoneInjury.7",
+  "b": "val:Coneflower.OzoneInjury.8",
+  "inliers": 0,
+  "hist": 0.281
+ }
+]

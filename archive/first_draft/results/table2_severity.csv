@@ -1,0 +1,6 @@
+severity_bin,test_patches,mean_labeled_damage_pct,mean_predicted_damage_pct,empty_predictions_pct,pooled_dice,pooled_recall
+no injury (0%),658,0.0,0.0437,92.4012,,
+trace (0 to 1%),117,0.5167,0.2996,69.2308,0.2562,0.2024
+light (1 to 6%),173,2.6483,2.1579,23.6994,0.528,0.4791
+moderate (6 to 25%),55,11.4022,11.8021,3.6364,0.7457,0.7588
+heavy (25% or more),36,41.2256,38.195,0.0,0.8253,0.795

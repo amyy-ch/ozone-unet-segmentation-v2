@@ -1,0 +1,115 @@
+{
+ "n_patches": 1039,
+ "n_kept": 736,
+ "exact": 0.8029891304347826,
+ "adjacent": 0.9918478260869565,
+ "kappa_qw": 0.8643748954277626,
+ "confusion": [
+  [
+   394,
+   18,
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   94,
+   128,
+   8,
+   0,
+   0,
+   0
+  ],
+  [
+   3,
+   7,
+   44,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   4,
+   16,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   9,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   2,
+   0
+  ]
+ ],
+ "leaf_pct_r2": 0.9025792092440011,
+ "leaf_pct_mae": 1.2140819706276453,
+ "photos": {
+  "Coneflower.NoInjury.5": {
+   "true_pct": 0.0,
+   "pred_pct": 0.03748430962944839,
+   "true_class": 0,
+   "pred_class": 0
+  },
+  "Coneflower.OzoneInjury.10": {
+   "true_pct": 0.16818232676711758,
+   "pred_pct": 0.1559307346294516,
+   "true_class": 0,
+   "pred_class": 0
+  },
+  "Coneflower.OzoneInjury.6": {
+   "true_pct": 2.313656419201627,
+   "pred_pct": 2.1073416494371116,
+   "true_class": 1,
+   "pred_class": 1
+  },
+  "Milkweed.OzoneInjury.3": {
+   "true_pct": 9.948244763873012,
+   "pred_pct": 8.969102554801829,
+   "true_class": 2,
+   "pred_class": 2
+  },
+  "Potato.OzoneInjury.3": {
+   "true_pct": 3.7000389886306806,
+   "pred_pct": 5.935256696350315,
+   "true_class": 1,
+   "pred_class": 1
+  },
+  "SnapBean.NoInjury.5": {
+   "true_pct": 0.0,
+   "pred_pct": 0.017541031357684988,
+   "true_class": 0,
+   "pred_class": 0
+  },
+  "SnapBean.OzoneInjury.11": {
+   "true_pct": 3.314751064918963,
+   "pred_pct": 5.416879963555584,
+   "true_class": 1,
+   "pred_class": 1
+  },
+  "SnapBean.OzoneInjury.23": {
+   "true_pct": 17.76653708497077,
+   "pred_pct": 14.974909206082437,
+   "true_class": 2,
+   "pred_class": 2
+  },
+  "SnapBean.OzoneInjury.4": {
+   "true_pct": 0.48609437188848165,
+   "pred_pct": 0.5449131005005001,
+   "true_class": 0,
+   "pred_class": 1
+  }
+ }
+}

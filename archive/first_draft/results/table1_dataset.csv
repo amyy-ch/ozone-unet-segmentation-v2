@@ -1,0 +1,13 @@
+species,split,injured_photographs,control_photographs,patches_with_injury,patches
+Coneflower,train,12,3,696,1712
+Milkweed,train,1,1,86,352
+Potato,train,2,1,92,168
+SnapBean,train,11,6,305,1400
+Coneflower,val,3,1,291,496
+Milkweed,val,1,1,96,352
+Potato,val,1,0,24,56
+SnapBean,val,2,1,36,264
+Coneflower,test,2,1,125,367
+Milkweed,test,1,0,152,176
+Potato,test,1,0,34,56
+SnapBean,test,3,1,70,440

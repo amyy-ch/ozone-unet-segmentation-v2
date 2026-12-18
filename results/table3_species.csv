@@ -1,0 +1,5 @@
+species,test_photographs,injured_patches,patches,pooled_dice,iou,precision,recall,mean_labeled_pct,mean_predicted_pct
+Coneflower,3,125,367,0.4752,0.3116,0.6073,0.3903,0.3851,0.2475
+Milkweed,1,119,176,0.7987,0.6649,0.8559,0.7487,7.3037,6.3883
+Potato,1,34,56,0.7547,0.606,0.7044,0.8127,1.6337,1.8847
+SnapBean,4,70,440,0.8045,0.6729,0.7561,0.8596,1.2943,1.4715
